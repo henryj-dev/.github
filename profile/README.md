@@ -55,7 +55,7 @@ Backend / infrastructure engineer. This org publishes infrastructure tools and
 independent projects. Each repository's README describes its scope and development
 stage.
 
-[![Email](https://img.shields.io/badge/email-jang%40hyochan.site-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:jang@hyochan.site)
+[![Email](https://img.shields.io/badge/email-github--.github%40yrneh.dev-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:github-.github@yrneh.dev)
 [![Blog](https://img.shields.io/badge/blog-hyochan.site-8250df?style=flat-square&logo=rss&logoColor=white)](https://hyochan.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yrneh--jang-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yrneh-jang/)
 [![GitHub](https://img.shields.io/badge/personal-@mack--erel-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/mack-erel?tab=repositories)
